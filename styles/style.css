@@ -1,18 +1,24 @@
+body {
+  font-size: 18px;
+  line-height: 1.35;
+}
+
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   min-height: 293px;
-  padding: 0 48px;
+  padding: 0 50px;
   align-items: center;
 }
 
 .logo {
   display: block;
-  width: 96px;
-  height: 96px;
+  width: 148px;
+  height: 105px;
 }
 
 .menu__list {
+  line-height: 1.2;
   display: flex;
   gap: 24px;
   list-style: circle;
@@ -25,6 +31,7 @@
   justify-self: end;
   max-width: 240px;
   font-style: normal;
+  max-width: 265px;
 }
 
 .description {
@@ -66,7 +73,8 @@
   flex-direction: column;
   text-transform: uppercase;
   letter-spacing: 0.3em;
-  font-size: 80px;
+  font-size: 96px;
+  line-height: 128px;
   color: #fff;
   font-weight: 850;
   margin: auto 0;
@@ -98,33 +106,32 @@
   color: #fff;
   background-color: transparent;
   border: 1px solid #fff;
+  font-size: 18px;
   padding: 14px 28px;
   cursor: pointer;
   text-transform: uppercase;
 }
 
 .lots {
-  margin-top: 180px;
-  padding: 0 24px;
-}
-
-.lots__title,
-.lots__more {
-  margin-left: 40px;
+  margin: 180px 24px 0;
+  padding: 0;
 }
 
 .lots__title {
+  margin: 0 0 20px 40px;
+  font-size: 40px;
   text-transform: uppercase;
 }
 
 .lots__list {
   display: flex;
-  gap: 24px;
+  gap: 25px;
+  margin: 0;
 }
 
 .lots__item {
   flex: 1 1 0;
-  min-height: 600px;
+  min-height: 596px;
 }
 
 .lots__list,
@@ -132,6 +139,9 @@
   list-style: none;
 }
 
+.card {
+  padding: 40px;
+}
 .lots__link,
 .card {
   position: relative;
@@ -145,7 +155,11 @@
   color: #fff;
   gap: 20px;
 }
-
+.lots__more {
+  display: block;
+  margin: 30px 0 0 40px;
+  font-size: 20px;
+}
 .card_film {
   background-image: url("../images/card-lot-01.jpg");
 }
@@ -164,8 +178,12 @@
 }
 
 .card__title {
+  font-size: 22px;
   text-decoration: underline;
   text-transform: uppercase;
+}
+.card__text {
+  font-size: 18px;
 }
 
 .card__title,
@@ -175,10 +193,11 @@
 }
 
 .about {
-  margin: 110px 24px 0;
+  margin: 150px 24px 0;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  gap: 25px;
+  align-items: start;
   min-height: 595px;
 }
 
@@ -198,8 +217,8 @@
 }
 
 .about__title {
-  margin: 60px 0 72px;
   font-size: 40px;
+  margin: 0 0 105px;
   text-transform: uppercase;
 }
 
@@ -212,13 +231,15 @@
 
 .about__column:last-child {
   grid-column: 2 / 4;
+  padding-top: 97px;
 }
 
 .footer {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
+  margin-top: 150px;
   min-height: 180px;
-  padding: 8px 50px 0;
+  padding: 0 50px;
   align-items: start;
 }
 
@@ -227,6 +248,7 @@
 }
 
 .footer__menu-list {
+  line-height: 1.2;
   display: flex;
   flex-direction: column;
   align-items: center;
